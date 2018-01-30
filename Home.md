@@ -1,27 +1,3 @@
-
-<style type="text/css">
-body
-{
-  font-family: Verdana;
-  font-size: 0.9em;
-  color: #000000;
-}
-
-.boxtext
-{
-     background-color: #dae6ea;
-     font-weight: bold;
-}
-
-.download
-{
-     background-color: #dae6ea;
-}
-
-</style>
-
-<html xmlns="http://www.w3.org/1999/xhtml">
-
 <table width="100%" cellpadding="0" border="0px" cellspacing="0" style="background-color:#dae6ea;">
     <tr>
         <td>
