@@ -1,5 +1,5 @@
 # Download
-OP-LOG  | [download](https://github.com/ChristophEMaurer/OPLOG/download/operationen-setup.exe)
+OP-LOG  | [download](https://github.com/ChristophEMaurer/OPLOG/raw/master/operationen/www/download/operationen-setup.exe)
 
 OP-LOG f&uuml;r 64-Bit Windows | [download](www\download\operationen-setup.exe-x86)
 
