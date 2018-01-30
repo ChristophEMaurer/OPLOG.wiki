@@ -1,7 +1,7 @@
 # Download
-OP-LOG  | [download](www\download\operationen-setup.exe)
+OP-LOG  | [download](https://github.com/ChristophEMaurer/OPLOG/download/operationen-setup.exe)
 
-OP-LOG f&uuml;r 64-Bit Windows | [download](www\download\operationen-setup.exe)
+OP-LOG f&uuml;r 64-Bit Windows | [download](www\download\operationen-setup.exe-x86)
 
 ## Verschiedenes
 * Flyer (.pdf) | [download](www\download\op-log-flyer.pdf)
