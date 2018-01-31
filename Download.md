@@ -86,7 +86,7 @@ OP-LOG Chirurgie läuft auf den Datenbanken
 * Microsoft SQL Azure
   * readme.txt | [download](https://github.com/ChristophEMaurer/OPLOG/raw/master/operationen/www/download/db/readme-sqlazure.txt)
   * Datenbank-Struktur und Daten (.zip) | [download](https://github.com/ChristophEMaurer/OPLOG/raw/master/operationen/www/download/db/sqlazure-operationen.zip)
-*  MySQL
+* MySQL
   * readme.txt | [download](https://github.com/ChristophEMaurer/OPLOG/raw/master/operationen/www/download/db/readme-mysql.txt)
   * Datenbank-Struktur und Daten (.zip) | [download](https://github.com/ChristophEMaurer/OPLOG/raw/master/operationen/www/download/db/mysql-operationen.zip)
 
