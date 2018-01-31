@@ -1,1 +1,1 @@
-this is the custom footer
+2010-2018 Prof. Dr. Said & Christoph Maurer 
